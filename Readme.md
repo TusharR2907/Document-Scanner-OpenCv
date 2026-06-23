@@ -61,6 +61,6 @@ Scanned Output
 
 ## Author
 
-Tushar R.
+Tushar
 B.Tech Mechanical Engineering, NSUT
 Aspiring Robotics Engineer
